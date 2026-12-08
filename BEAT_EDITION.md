@@ -13,6 +13,11 @@ La batería de VIBEMACHINE convertida en firmware para el FM-1, con la interfaz 
 
 Parte de FM1 Open V14, el firmware abierto oficial de M-VAVE. El instrumento DX7 de fábrica sigue enlazado pero queda en silencio. Su banco de 128 voces se cambió por una sola voz INIT, y eso liberó unos 10 KB de flash y 16 KB de RAM para BEAT EDITION.
 
+## Novedades 1.5.5
+
+- **Se instala encima de cualquier otro firmware.** El instalador web (`CREAR_INSTALADOR.bat`) reconoce si el FM-1 tiene el original V15 u otro firmware de la comunidad y lo reemplaza directamente, sin activar el "force flash". Solo pide confirmar. El otro firmware tiene que aceptar actualizaciones por USB-MIDI, como todos los del hub.
+- **Identidad propia para The Firmware Hub: FM-1_8962451.**
+
 ## Novedades 1.5.4
 
 - **Skin por defecto: MONO DARK (negro con blanco).** Se aplica la primera vez que se enciende; si ya tenías una skin guardada, la mantiene (se cambia en SETTINGS → THEME).
