@@ -20,7 +20,7 @@ Full manual (Spanish): [BEAT_EDITION.md](BEAT_EDITION.md)
 
 ## Build
 
-Windows: `COMPILAR.bat` builds `VIBEMACHINE-BEAT.fwsc`; `CREAR_INSTALADOR.bat` builds a web installer. Firmware identity: `FM-1_8624510`.
+Windows: `COMPILAR.bat` builds `VIBEMACHINE-BEAT.fwsc`; `CREAR_INSTALADOR.bat` builds a web installer. Firmware identity: `FM-1_8962451`.
 
 ## Notes
 
