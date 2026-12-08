@@ -1,4 +1,4 @@
-# VIBEMACHINE BEAT EDITION 1.5.4 para M-VAVE FM-1
+# VIBEMACHINE BEAT EDITION 1.5.5 para M-VAVE FM-1
 
 La batería de VIBEMACHINE convertida en firmware para el FM-1, con la interfaz en inglés. *Vibecoded by Naik.* Mantiene el mismo motor de síntesis (8 partes, 25 sonidos por parte y 25 kits) y el secuenciador con acento, roll, swing y largo de 1 a 64 pasos. Además trae:
 
