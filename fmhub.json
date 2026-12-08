@@ -7,5 +7,6 @@
   ],
   "image": "docs/card.png",
   "color": "#FFFFFF",
-  "sounds": "own"
+  "sounds": "own",
+  "verify": "hub-ab727d0b"
 }
