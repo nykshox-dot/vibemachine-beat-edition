@@ -4,6 +4,12 @@ A drum machine firmware for the M-VAVE FM-1, from the VIBEMACHINE Android groove
 
 ![card](docs/card.png)
 
+## Sister firmwares, made to play live
+
+VIBEMACHINE comes in two editions, **BEAT** and **WAVE**, made as a pair for creating music and playing it live. On both you build patterns fast, play them, and throw effects on them at the same time: the white keys switch patterns while the black keys play the FX.
+
+Each edition does one thing well, so it sounds better and can do more than one firmware trying to do everything: this one specializes in **drums**, the [WAVE EDITION](https://github.com/nykshox-dot/vibemachine-wave-edition) in the synth tracks. Two FM-1s link easily over MIDI (USB, DIN or Bluetooth): one sends the clock and the other follows, start and stop included.
+
 ## What it does
 
 - **25 kits, all synthesized** (no samples), 16-bit: 808, 909, techno, house, lo-fi, IDM, chiptune and more, plus GABBER, BREAKS (amen-style), IDM DRILL and SHOUT (short HEY / HO / YO / WOO voices from a formant oscillator).
